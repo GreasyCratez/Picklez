@@ -1,0 +1,29 @@
+{
+  "name": "Picklez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Pklz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "PICKLEZ",
+  "knobs": [
+    { "parameter": 1, "label": "Drive" },
+    { "parameter": 2, "label": "Tone" },
+    { "parameter": 3, "label": "Level" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 5, "label": "Voice" },
+    { "parameter": 6, "label": "Bass" },
+    { "parameter": 8, "label": "Blend" }
+  ],
+  "file32": "VST/picklez-arm32.so",
+  "file64": "VST/picklez-arm64.so",
+  "description": "A circuit-modelled green mid-hump overdrive with five voices ('79, '82, Asym, LED, Lift), bass, hump, blend, bite, tight, gate, a boost for slamming amps and a circuit-bent BENT page. Stereo.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

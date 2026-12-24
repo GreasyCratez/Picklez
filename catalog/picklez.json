@@ -1,0 +1,18 @@
+{
+  "id": "picklez",
+  "name": "Picklez",
+  "author": "GreasyCratez",
+  "repo": "GreasyCratez/Picklez",
+  "kind": "effect",
+  "license": "MIT",
+  "summary": "A green mid-hump overdrive with five clipping voices, bass, mids, blend, bite, tight and gate controls, a boost after the pedal and a circuit-bent BENT page. Modelled stage by stage, stereo.",
+  "style": "distortion",
+  "tags": [
+    "overdrive",
+    "boost",
+    "pedal-style",
+    "circuit-bent"
+  ],
+  "min_os": "3.10.1",
+  "screenshot": "https://raw.githubusercontent.com/GreasyCratez/Picklez/v0.1.0/docs/screenshots/picklez.png"
+}
